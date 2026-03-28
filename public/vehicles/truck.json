@@ -1,0 +1,42 @@
+{
+  "id": "truck",
+  "name": "Camioneta",
+  "description": "Pesada y potente. Domina el terreno.",
+  "thumbnail": "/vehicles/thumbnails/truck.png",
+  "visual": {
+    "bodySize": [2.4, 0.9, 5.0],
+    "cabinSize": [2.2, 0.7, 2.0],
+    "cabinOffset": [0, 1.05, -0.8],
+    "wheelRadius": 0.44,
+    "wheelWidth": 0.36,
+    "parts": {
+      "body":   { "color": "#1a5276" },
+      "cabin":  { "color": "#154360" },
+      "wheels": { "color": "#111111" },
+      "roof":   { "color": "#154360" },
+      "glass":  { "color": "#85c1e9" }
+    }
+  },
+  "stats": {
+    "mass": 2400,
+    "horsepower": 220,
+    "torqueNm": 450,
+    "finalDriveRatio": 4.1,
+    "tireFriction": 0.9,
+    "suspensionStiffness": 28,
+    "suspensionDamping": 6,
+    "weightDistribution": 0.45,
+    "idleRpm": 700,
+    "redlineRpm": 5500,
+    "maxRpm": 6000,
+    "gearRatios": [
+      { "gear": -1, "ratio": 4.0 },
+      { "gear": 1,  "ratio": 4.0 },
+      { "gear": 2,  "ratio": 2.4 },
+      { "gear": 3,  "ratio": 1.6 },
+      { "gear": 4,  "ratio": 1.1 },
+      { "gear": 5,  "ratio": 0.82 },
+      { "gear": 6,  "ratio": 0.65 }
+    ]
+  }
+}

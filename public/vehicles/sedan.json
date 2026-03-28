@@ -1,0 +1,42 @@
+{
+  "id": "sedan",
+  "name": "Sedán",
+  "description": "Equilibrado. Buena tracción en pendientes.",
+  "thumbnail": "/vehicles/thumbnails/sedan.png",
+  "visual": {
+    "bodySize": [2, 0.65, 4.2],
+    "cabinSize": [1.7, 0.55, 2.1],
+    "cabinOffset": [0, 0.95, -0.15],
+    "wheelRadius": 0.34,
+    "wheelWidth": 0.28,
+    "parts": {
+      "body":   { "color": "#c0392b" },
+      "cabin":  { "color": "#922b21" },
+      "wheels": { "color": "#1a1a1a" },
+      "roof":   { "color": "#922b21" },
+      "glass":  { "color": "#aed6f1" }
+    }
+  },
+  "stats": {
+    "mass": 1200,
+    "horsepower": 140,
+    "torqueNm": 200,
+    "finalDriveRatio": 3.7,
+    "tireFriction": 0.85,
+    "suspensionStiffness": 20,
+    "suspensionDamping": 4,
+    "weightDistribution": 0.5,
+    "idleRpm": 800,
+    "redlineRpm": 7000,
+    "maxRpm": 7500,
+    "gearRatios": [
+      { "gear": -1, "ratio": 3.5 },
+      { "gear": 1,  "ratio": 3.5 },
+      { "gear": 2,  "ratio": 2.1 },
+      { "gear": 3,  "ratio": 1.4 },
+      { "gear": 4,  "ratio": 1.0 },
+      { "gear": 5,  "ratio": 0.75 },
+      { "gear": 6,  "ratio": 0.6 }
+    ]
+  }
+}

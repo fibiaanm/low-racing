@@ -1,0 +1,25 @@
+{
+  "vehicles": [
+    {
+      "id": "sedan",
+      "name": "Sedán",
+      "description": "Equilibrado. Buena tracción en pendientes.",
+      "thumbnail": "/vehicles/thumbnails/sedan.png",
+      "manifest": "/vehicles/sedan.json"
+    },
+    {
+      "id": "truck",
+      "name": "Camioneta",
+      "description": "Pesada y potente. Domina el terreno.",
+      "thumbnail": "/vehicles/thumbnails/truck.png",
+      "manifest": "/vehicles/truck.json"
+    },
+    {
+      "id": "sports",
+      "name": "Deportivo",
+      "description": "Ligero y rápido. Difícil de controlar.",
+      "thumbnail": "/vehicles/thumbnails/sports.png",
+      "manifest": "/vehicles/sports.json"
+    }
+  ]
+}

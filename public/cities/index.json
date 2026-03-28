@@ -1,0 +1,11 @@
+{
+  "cities": [
+    {
+      "id": "low-city",
+      "name": "Low City",
+      "description": "Ciudad urbana con zonas comerciales, residenciales y colinas",
+      "thumbnail": "/cities/thumbnails/low-city.png",
+      "manifest": "/cities/low-city.json"
+    }
+  ]
+}
